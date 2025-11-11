@@ -1,0 +1,229 @@
+.gradeList {
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.headerLeft h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.headerLeft p {
+  color: var(--gray-dark);
+  font-size: 16px;
+}
+
+.headerRight {
+  display: flex;
+  gap: 12px;
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.statisticsSummary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.statCard {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.statCard h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gray-dark);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.assignmentCell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.assignmentCell strong {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.assignmentType {
+  font-size: 12px;
+  color: var(--gray-dark);
+  text-transform: capitalize;
+  background: var(--background);
+  padding: 2px 6px;
+  border-radius: 4px;
+  display: inline-block;
+  width: fit-content;
+}
+
+.gradeCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gradeScore {
+  font-weight: 600;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: var(--white);
+}
+
+.letterGrade {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gray-dark);
+}
+
+.percentage {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Grade Colors */
+.gradeA {
+  background: var(--success);
+}
+
+.gradeB {
+  background: #2D9CDB;
+}
+
+.gradeC {
+  background: var(--warning);
+}
+
+.gradeD {
+  background: #F2994A;
+}
+
+.gradeF {
+  background: var(--error);
+}
+
+.actionButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.editBtn, .deleteBtn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.editBtn {
+  background: var(--secondary);
+  color: var(--white);
+}
+
+.deleteBtn {
+  background: var(--error);
+  color: var(--white);
+}
+
+.editBtn:hover, .deleteBtn:hover {
+  opacity: 0.9;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.emptyState h3 {
+  font-size: 20px;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.emptyState p {
+  color: var(--gray-dark);
+  margin-bottom: 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: var(--gray-dark);
+}
+
+.tableCard {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .gradeList {
+    padding: 16px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .headerRight {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .headerRight .btn {
+    flex: 1;
+    text-align: center;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .statisticsSummary {
+    grid-template-columns: 1fr;
+  }
+
+  .actionButtons {
+    flex-direction: column;
+  }
+}

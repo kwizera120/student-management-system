@@ -1,0 +1,38 @@
+.sidebar {
+  width: 250px;
+  background-color: #343a40;
+  color: white;
+  padding: 20px 0;
+  min-height: calc(100vh - 80px);
+}
+
+.navigation ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navigation li {
+  margin-bottom: 5px;
+}
+
+.navigation a {
+  display: block;
+  color: #adb5bd;
+  text-decoration: none;
+  padding: 12px 20px;
+  transition: all 0.3s;
+  border-left: 3px solid transparent;
+}
+
+.navigation a:hover {
+  background-color: #495057;
+  color: white;
+  border-left-color: #007bff;
+}
+
+.navigation a.active {
+  background-color: #007bff;
+  color: white;
+  border-left-color: #007bff;
+}

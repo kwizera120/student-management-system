@@ -1,0 +1,389 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.modalHeader h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--gray-dark);
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  color: var(--text);
+}
+
+.form {
+  padding: 24px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.formGroup {
+  margin-bottom: 0;
+}
+
+.formLabel {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.formInput {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid var(--gray-light);
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.formInput:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(47, 128, 237, 0.1);
+}
+
+.formInput:disabled {
+  background-color: var(--background);
+  cursor: not-allowed;
+}
+
+.bulkActions {
+  background: var(--background);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.bulkActions h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.bulkButtons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.bulkBtn {
+  padding: 10px 16px;
+  border: 2px solid;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: var(--white);
+}
+
+.bulkPresent {
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.bulkPresent:hover {
+  background: var(--success);
+  color: var(--white);
+}
+
+.bulkAbsent {
+  border-color: var(--error);
+  color: var(--error);
+}
+
+.bulkAbsent:hover {
+  background: var(--error);
+  color: var(--white);
+}
+
+.bulkLate {
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.bulkLate:hover {
+  background: var(--warning);
+  color: var(--white);
+}
+
+.attendanceSummary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: var(--white);
+  border: 1px solid var(--gray-light);
+  border-radius: 8px;
+}
+
+.summaryItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.summaryLabel {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.summaryValue {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.studentsSection {
+  margin-bottom: 24px;
+}
+
+.studentsSection h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+.studentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.studentRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: var(--background);
+  border-radius: 8px;
+  border: 1px solid var(--gray-light);
+}
+
+.studentInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.studentAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.studentName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.studentEmail {
+  font-size: 12px;
+  color: var(--gray-dark);
+}
+
+.statusOptions {
+  display: flex;
+  gap: 8px;
+}
+
+.statusOption {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.statusRadio {
+  display: none;
+}
+
+.statusLabel {
+  padding: 8px 12px;
+  border: 2px solid;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: var(--white);
+}
+
+.statusRadio:checked + .statusLabel {
+  color: var(--white);
+}
+
+.statusPresent {
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.statusRadio:checked + .statusPresent {
+  background: var(--success);
+  border-color: var(--success);
+}
+
+.statusAbsent {
+  border-color: var(--error);
+  color: var(--error);
+}
+
+.statusRadio:checked + .statusAbsent {
+  background: var(--error);
+  border-color: var(--error);
+}
+
+.statusLate {
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.statusRadio:checked + .statusLate {
+  background: var(--warning);
+  border-color: var(--warning);
+}
+
+.statusExcused {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.statusRadio:checked + .statusExcused {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.formActions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 20px;
+  border-top: 1px solid var(--gray-light);
+}
+
+.errorMessage {
+  background-color: rgba(235, 87, 87, 0.1);
+  border: 1px solid var(--error);
+  color: var(--error);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.loading, .emptyState {
+  text-align: center;
+  padding: 40px;
+  color: var(--gray-dark);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .modal {
+    margin: 0;
+    max-height: 100vh;
+    border-radius: 0;
+  }
+
+  .modalHeader {
+    padding: 20px;
+  }
+
+  .form {
+    padding: 20px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .bulkButtons {
+    flex-direction: column;
+  }
+
+  .studentRow {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+
+  .statusOptions {
+    justify-content: space-between;
+  }
+
+  .formActions {
+    flex-direction: column;
+  }
+}

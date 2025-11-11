@@ -1,0 +1,194 @@
+.userList {
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.headerLeft h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.headerLeft p {
+  color: var(--gray-dark);
+  font-size: 16px;
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.userGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.userCard {
+  background: var(--white);
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(135, 206, 235, 0.2);
+  transition: all 0.3s ease;
+}
+
+.userCard:hover {
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-2px);
+}
+
+.userHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.userAvatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.userInfo h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.userInfo p {
+  font-size: 14px;
+  color: var(--gray-dark);
+  margin: 0;
+}
+
+.userRole {
+  background: var(--secondary);
+  color: var(--white);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.userDetails {
+  margin-bottom: 20px;
+}
+
+.detailItem {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.detailItem strong {
+  color: var(--gray-dark);
+}
+
+.userActions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.viewBtn, .editBtn, .deleteBtn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.viewBtn {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.editBtn {
+  background: var(--secondary);
+  color: var(--white);
+}
+
+.deleteBtn {
+  background: var(--error);
+  color: var(--white);
+}
+
+.viewBtn:hover, .editBtn:hover, .deleteBtn:hover {
+  opacity: 0.9;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(135, 206, 235, 0.2);
+}
+
+.emptyState h3 {
+  font-size: 20px;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.emptyState p {
+  color: var(--gray-dark);
+  margin-bottom: 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: var(--gray-dark);
+}
+
+@media (max-width: 768px) {
+  .userList {
+    padding: 16px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .userGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .userActions {
+    flex-direction: column;
+  }
+}
